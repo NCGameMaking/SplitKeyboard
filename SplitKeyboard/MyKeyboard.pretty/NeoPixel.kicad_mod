@@ -1,0 +1,416 @@
+(footprint "NeoPixel"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Add-on for regular choc-footprints with 6028 reverse mount LED")
+	(tags "kailh choc 6028 rearmount rear mount led rgb backlight")
+	(property "Reference" "D64"
+		(at 0 -2.6 180)
+		(layer "F.SilkS")
+		(uuid "71f6cd53-4cfd-4035-910f-40e31e006e40")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SK6812MINI-E"
+		(at 0 -3 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8877377-68dd-4ff6-97fb-51d83a78eb68")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4960/4960_SK6812MINI-E_REV02_EN.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47237537-d862-4764-b729-e6f63843cdfa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "RGB LED with integrated controller"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "95ba993d-f8de-46bd-a796-82b0f24dbde5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property ki_fp_filters "LED*SK6812MINI*PLCC*3.5x3.5mm*P1.75mm*")
+	(sheetname "/left/")
+	(sheetfile "left.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 3.5 -1.25) (xy 3.5 -1.73) (xy 3.98 -1.25) (xy 3.5 -1.25)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "3f4061b4-e4d5-4ca0-8cd5-f59b421de90c")
+	)
+	(fp_line
+		(start -0.25 4.45)
+		(end 0 4.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "e3e83616-b481-4d15-8f80-70c7bc070686")
+	)
+	(fp_line
+		(start 0 4.7)
+		(end -0.25 4.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "f4e3da7a-fba8-4dd4-b4ff-b287781d3a60")
+	)
+	(fp_line
+		(start 0 4.7)
+		(end 0.25 4.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "3a33a247-0dcb-4e7c-abcb-70573ee20b30")
+	)
+	(fp_line
+		(start 0.25 4.45)
+		(end 0 4.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "92533c3c-981f-43ed-aab9-89aea3649236")
+	)
+	(fp_line
+		(start -1.699999 -0.702841)
+		(end -1.699999 0.702843)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b917b34f-e736-47c3-910f-eeab03b62d08")
+	)
+	(fp_line
+		(start -0.794452 1.5)
+		(end 0.794453 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "fe3fcd21-6202-437c-9c42-b5078c9555d9")
+	)
+	(fp_line
+		(start 0.794452 -1.499999)
+		(end -0.794452 -1.499999)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e67ff1d2-2135-4c77-b779-69cce0134ddb")
+	)
+	(fp_line
+		(start 1.699999 0.702843)
+		(end 1.699999 -0.702841)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ce94b2d4-285e-4e0a-abfe-7a21d24dd177")
+	)
+	(fp_arc
+		(start -1.749484 -0.919719)
+		(mid -1.712527 -0.814067)
+		(end -1.699999 -0.702842)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "41b12715-8cab-4e86-a55e-403d5025d073")
+	)
+	(fp_arc
+		(start -1.749484 -0.919719)
+		(mid -1.63807 -1.504033)
+		(end -1.046711 -1.568296)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f09ff298-a5bb-4144-b278-9f55d9452938")
+	)
+	(fp_arc
+		(start -1.699999 0.702843)
+		(mid -1.712527 0.814069)
+		(end -1.749484 0.919721)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "400aac2a-77b4-40a4-91e6-38d56b7a8fa2")
+	)
+	(fp_arc
+		(start -1.046711 1.5683)
+		(mid -1.638071 1.504036)
+		(end -1.749484 0.919721)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2452b496-3ddc-4380-b290-b835ca5a4086")
+	)
+	(fp_arc
+		(start -1.046711 1.5683)
+		(mid -0.925123 1.517378)
+		(end -0.794453 1.500001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "38c9ee84-8c7b-4daf-9fcc-3d13d602e1c5")
+	)
+	(fp_arc
+		(start -0.794452 -1.499999)
+		(mid -0.925122 -1.517376)
+		(end -1.04671 -1.568298)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "aa6b26bb-1736-4664-aad5-43b5efcaafea")
+	)
+	(fp_arc
+		(start 0.794453 1.5)
+		(mid 0.925123 1.517377)
+		(end 1.046711 1.568299)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a9b335e5-b4c8-48d0-b3f8-8d3ce4844cad")
+	)
+	(fp_arc
+		(start 1.046711 -1.568298)
+		(mid 0.925123 -1.517376)
+		(end 0.794452 -1.499999)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8578326b-e07e-4ad7-a1d0-c71a35c43ae8")
+	)
+	(fp_arc
+		(start 1.046711 -1.568298)
+		(mid 1.638072 -1.504034)
+		(end 1.749484 -0.919718)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "21c57a9d-5166-4056-b97e-b081d9b8af52")
+	)
+	(fp_arc
+		(start 1.699999 -0.702841)
+		(mid 1.712527 -0.814067)
+		(end 1.749484 -0.919719)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ee531e9d-ebd7-46d7-aa0f-7eaf9f2de658")
+	)
+	(fp_arc
+		(start 1.749484 0.919721)
+		(mid 1.638071 1.504035)
+		(end 1.046711 1.568299)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "50a0e137-04eb-4fa9-89f8-f3559a8745c3")
+	)
+	(fp_arc
+		(start 1.749484 0.919721)
+		(mid 1.712527 0.814069)
+		(end 1.699999 0.702844)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a340b8cf-9176-4586-8405-3fc8c5d3d213")
+	)
+	(fp_line
+		(start -3.8 -1.999999)
+		(end 3.8 -1.999999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "07e99675-3b0f-48a0-b4e5-a8536c5fb3d9")
+	)
+	(fp_line
+		(start -3.8 2.000001)
+		(end -3.8 -1.999999)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5c706f5b-3eee-41f7-aad2-a6761b8b3c40")
+	)
+	(fp_line
+		(start 3.8 -1.999999)
+		(end 3.8 2.000001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "00ec6aec-e49a-4841-8c66-c6ca20080dac")
+	)
+	(fp_line
+		(start 3.8 2.000001)
+		(end -3.8 2.000001)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0bd95fb7-d90e-483f-a173-c0ecd5c79831")
+	)
+	(fp_line
+		(start -1.6 -1.399999)
+		(end 1.1 -1.399999)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "41296d52-dc6d-4ebe-9811-968ae9ca0b98")
+	)
+	(fp_line
+		(start -1.6 1.400001)
+		(end -1.6 -1.399999)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "445247ef-1c53-4d3f-97ec-7a3b1cd268da")
+	)
+	(fp_line
+		(start 1.6 -0.899999)
+		(end 1.1 -1.399999)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1941ac58-efc9-44f3-82e6-229d7282712e")
+	)
+	(fp_line
+		(start 1.6 -0.899999)
+		(end 1.6 1.400001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c14f7222-5f84-4672-87dd-7e37354c3f89")
+	)
+	(fp_line
+		(start 1.6 1.400001)
+		(end -1.6 1.400001)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "40b28c4d-7892-4ef4-98d6-cbadde99df8a")
+	)
+	(pad "1" smd roundrect
+		(at -2.725 0.75 270)
+		(size 0.82 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "ea0b028a-0cd8-4281-91d2-4a134eb96208")
+	)
+	(pad "2" smd roundrect
+		(at -2.725 -0.75 270)
+		(size 0.82 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "c64e74df-cfea-41dd-8721-fbb90d837b73")
+	)
+	(pad "3" smd roundrect
+		(at 2.725 0.75 270)
+		(size 0.82 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "e1694e1f-31c7-43f7-9b47-5cba547fbea3")
+	)
+	(pad "4" smd roundrect
+		(at 2.725 -0.75 270)
+		(size 0.82 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(chamfer_ratio 0.5)
+		(chamfer top_left)
+		(uuid "bcd0d566-7736-4f8a-83e2-1b5be485d54c")
+	)
+	(embedded_fonts no)
+	(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/LED_SK6812MINI-E.step"
+		(offset
+			(xyz 0 -5.08 -1.76)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 0)
+		)
+	)
+)
