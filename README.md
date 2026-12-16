@@ -5,6 +5,7 @@
 This is a 42-Key SplitKeyboard powered by a XIAO-nRF52840-SMD. It has 42 Kailh Choc V1 tactile clicky switches, 42 Neopixel SK6812 MINI-E RGB lights, a removable LiPO battery (3.7V 301230) and uses ZMK firmware.
 
 The name and color theme was inspired by the latest Tron movie : Tron Ares
+The layout is the Corne 42 Key ergonomic keyboard
 
 This is my very first keyboard project I made for the Half-Life YSWS by HackClub!
 
@@ -42,9 +43,10 @@ Schematics and PCB were made in KiCad 10.0
 
 # Firmware Overview
 
-The firmware I will use is ZMK firmware. I will get back to this soon
+The firmware I will use is ZMK firmware. I installed the Cli and adjusted the default code to adjust to my pin layout. One small mishap I realised was that in the schematics I used a 5x4 button layout but in the PCB design process I wanted it to be a Corne themed keyboard, so I unknowingly changed it without realising the repercussions in the future. In the end, it wasn't that big of a deal, just remapped the layout and key functionality.
 
 # BOM:
+
 
 
 
