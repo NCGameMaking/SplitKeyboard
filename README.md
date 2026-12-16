@@ -1,6 +1,6 @@
 # SplitKeyboard
 
-![Uploading BetterFinalRenderSplitKeyboard.png…]()
+<img width="1920" height="1080" alt="BetterFinalRenderSplitKeyboard" src="https://github.com/user-attachments/assets/1bdfa7d0-0e99-4a18-b29f-7305d1449e38" />
 
 This is a 42-Key SplitKeyboard powered by a XIAO-nRF52840-SMD. It has 42 Kailh Choc V1 tactile clicky switches, 42 Neopixel SK6812 MINI-E RGB lights, a removable LiPO battery (3.7V 301230) and uses ZMK firmware.
 
@@ -18,8 +18,7 @@ This is my very first keyboard project I made for the Half-Life YSWS by HackClub
 So the 2 keyboards fit inside their own case held together by 4 M2 2.2mm screws each
 Each half has 2 pieces, 1 tray and 1 cover. The tray has a holder for the LiPO battery and stores the PCB inside of it, and the cover just covers the PCB so the keyboard looks nice and polished!
 
-![Uploading image.png…]()
-
+<img width="1741" height="992" alt="image" src="https://github.com/user-attachments/assets/e936eafa-e858-4c62-a0b4-631f0d973a06" />
 
 Originally made in Autodesk Fusion, however due to performance reasons with my device, I switched to Onshape. It worked just as fine. Final render was made in Blender.
 
