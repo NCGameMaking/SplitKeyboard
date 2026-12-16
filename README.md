@@ -22,6 +22,9 @@ Each half has 2 pieces, 1 tray and 1 cover. The tray has a holder for the LiPO b
 
 Originally made in Autodesk Fusion, however due to performance reasons with my device, I switched to Onshape. It worked just as fine. Final render was made in Blender.
 
+If you want to see the project in Onshape,  here is the [link]
+(https://cad.onshape.com/documents/870f6e3904e1644e4eaace78/w/99e31ba0c7ff4060f19f18c1/e/a80d9c7debd575203fc2e7bb?renderMode=0&uiState=6b21fa454ed7dc97d6013a44)
+
 # PCB:
 
 Schematics and PCB were made in KiCad 10.0
