@@ -112,8 +112,6 @@ These are the keys I want to print.
 
 ![image](https://halflife.hackclub-assets.com/sessions/H1UNfKeiXo6fn4gM7gioqmiooX6DUU7w/8ce0b0f038459a4902bb07747242f494a2b7864e1a32703da8efaf9349d0c272.png)
 
-But yeah after that, I wanted to add some bling, some drip brotha. So I dripped out my PCB with some tuff ahh silkscreen art. Picasso got nothin on me bruv.
-
 [Timelapse](https://lookout.hackclub.com/api/media/00d33019-de87-4c8c-a46a-ed0b37048d61/video.mp4)
 
 [Timelapse](https://lookout.hackclub.com/api/media/45cd36db-63bc-4578-83ca-7ae4d244b045/video.mp4)
