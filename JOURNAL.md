@@ -16,7 +16,7 @@
 
 1. [2026-12-14: # Started Schematics of my Split Keyboard](#2026-12-14-started-schematics-of-my-split-keyboard)
 2. [2026-12-14: # Added some Neopixel lights to the keyboard](#2026-12-14-added-some-neopixel-lights-to-the-keyboard)
-3. [2026-12-15: # Fully routed everything in PCB Editor!](#2026-12-15-fully-routed-everything-in-pcb-editor)
+3. [2026-12-14: # Fully routed everything in PCB Editor!](#2026-12-14-fully-routed-everything-in-pcb-editor)
 4. [2026-12-15: # Finished the 3D model!](#2026-12-15-finished-the-3d-model)
 5. [2026-12-15: # Importing into Blender and Making Final Render!](#2026-12-15-importing-into-blender-and-making-final-render)
 
@@ -54,7 +54,7 @@ As I recalled from the MidiKeyboard Tutorial I added 42 Neopixel LEDS across the
 
 [Timelapse](https://lookout.hackclub.com/api/media/89e8f000-79f2-45a2-a4dd-70b4c888f45e/video.mp4)
 
-### 2026-12-15: # Fully routed everything in PCB Editor!
+### 2026-12-14: # Fully routed everything in PCB Editor!
 
 **11.47h**
 
