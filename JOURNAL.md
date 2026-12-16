@@ -14,7 +14,7 @@
 
 ## Contents
 
-1. [2026-12-15: # Started Schematics of my Split Keyboard](#2026-12-15-started-schematics-of-my-split-keyboard)
+1. [2026-12-14: # Started Schematics of my Split Keyboard](#2026-12-14-started-schematics-of-my-split-keyboard)
 2. [2026-12-15: # Added some Neopixel lights to the keyboard](#2026-12-15-added-some-neopixel-lights-to-the-keyboard)
 3. [2026-12-15: # Fully routed everything in PCB Editor!](#2026-12-15-fully-routed-everything-in-pcb-editor)
 4. [2026-12-15: # Finished the 3D model!](#2026-12-15-finished-the-3d-model)
@@ -22,7 +22,7 @@
 
 ## Design
 
-### 2026-12-15: # Started Schematics of my Split Keyboard
+### 2026-12-14: # Started Schematics of my Split Keyboard
 
 **1.22h**
 
