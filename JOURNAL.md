@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 3 | 21.75h | 5 |
+| Week 5 | Tier 3 | 22.61h | 5 |
 
 ## Contents
 
@@ -56,7 +56,7 @@ As I recalled from the MidiKeyboard Tutorial I added 42 Neopixel LEDS across the
 
 ### 2026-12-14: # Fully routed everything in PCB Editor!
 
-**11.47h**
+**12.33h**
 
 # Fully routed everything in PCB Editor!
 
@@ -74,17 +74,17 @@ and did some Front silkscreen art! I then realised later that by placing the JST
 
 I think now I'm done with the Electronics, now onto the CADDING!
 
-
-
 ![image](https://halflife.hackclub-assets.com/sessions/H1UNfKeiXo6fn4gM7gioqmiooX6DUU7w/281c157ee7604c53aebf93dce96a53cfd55733a88b0ba9b524136f3152942c4b.png)
+
+Nearly forgot to mention, after that, I wanted to add some bling, some drip brotha. So I dripped out my PCB with some tuff ahh silkscreen art. Picasso got nothin on me bruv.
 
 ![image](https://halflife.hackclub-assets.com/sessions/H1UNfKeiXo6fn4gM7gioqmiooX6DUU7w/ddd512ae76dd6b6c72870ae67f7e2881818db19336f26e8d069ea3a345d98c0c.png)
 
 ![image](https://halflife.hackclub-assets.com/sessions/H1UNfKeiXo6fn4gM7gioqmiooX6DUU7w/e0a51e1594c1fd96909480ffab191f766470592996ef567de4a33881b9a3f0ec.png)
 
-*Spaghetti of doom!*
-
 [Timelapse](https://lookout.hackclub.com/api/media/bb3afdcd-8e6d-40c0-8258-2e5307cdf3ef/video.mp4)
+
+[Timelapse](https://lookout.hackclub.com/api/media/ad67c454-f6e0-4eff-b393-579aa3c1042c/video.mp4)
 
 ### 2026-12-15: # Finished the 3D model!
 
