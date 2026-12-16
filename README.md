@@ -1,6 +1,6 @@
 # SplitKeyboard
 
-<img width="950" height="987" alt="image" src="https://github.com/user-attachments/assets/f4c04fed-d2c7-4b66-b598-054245a41bc1" />
+![Uploading BetterFinalRenderSplitKeyboard.png…]()
 
 This is a 42-Key SplitKeyboard powered by a XIAO-nRF52840-SMD. It has 42 Kailh Choc V1 tactile clicky switches, 42 Neopixel SK6812 MINI-E RGB lights, a removable LiPO battery (3.7V 301230) and uses ZMK firmware.
 
