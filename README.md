@@ -1,8 +1,8 @@
 # Tron-board
 
 <img width="1920" height="1080" alt="BetterFinalRenderSplitKeyboard" src="https://github.com/user-attachments/assets/1bdfa7d0-0e99-4a18-b29f-7305d1449e38" />
-
-
+A final render of keyboard made in blender.  
+  
 This is a 42-Key SplitKeyboard powered by a XIAO-nRF52840-SMD. It has 42 Kailh Choc V1 tactile clicky switches, 42 Neopixel SK6812 MINI-E RGB lights, a removable LiPO battery (3.7V 301230) and uses ZMK firmware.
 
 The name and color theme was inspired by the latest Tron movie : Tron Ares
