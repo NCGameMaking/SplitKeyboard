@@ -28,6 +28,8 @@ Originally made in Autodesk Fusion, however due to performance reasons with my d
 
 If you want to see the project in Onshape,  here is the [link](https://cad.onshape.com/documents/870f6e3904e1644e4eaace78/w/99e31ba0c7ff4060f19f18c1/e/a80d9c7debd575203fc2e7bb?renderMode=0&uiState=6b21fa664ed7dc97d6013ab7)
 
+# https://cad.onshape.com/documents/870f6e3904e1644e4eaace78/w/99e31ba0c7ff4060f19f18c1/e/a80d9c7debd575203fc2e7bb?renderMode=0&uiState=6b21fa664ed7dc97d6013ab7
+
 # PCB:
 
 Schematics and PCB were made in KiCad 10.0
