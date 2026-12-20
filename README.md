@@ -43,15 +43,16 @@ If you want to see the project in Onshape,  here is the [link](https://cad.onsha
 
 Schematics and PCB were made in KiCad 10.0
 
-<img width="1581" height="648" alt="image" src="https://github.com/user-attachments/assets/8f028cca-8647-4da7-a953-8d5eddcd0593" />
+<img width="1500" height="617" alt="image" src="https://github.com/user-attachments/assets/c4df0bfe-6eae-4f9a-996d-0c9900a74a17" />
 
 **Left Side**
 
-<img width="1248" height="861" alt="image" src="https://github.com/user-attachments/assets/cbf15c86-6f47-4a62-a74d-5ccc05be682a" />
+<img width="1153" height="797" alt="image" src="https://github.com/user-attachments/assets/03090f7f-515e-4cf3-b15e-4995814aa060" />
 
 **Right Side**
 
-<img width="1255" height="865" alt="image" src="https://github.com/user-attachments/assets/96e1c1b5-43d1-45e4-a28a-26d8d7a30366" />
+<img width="1256" height="866" alt="image" src="https://github.com/user-attachments/assets/fd7b73be-ba7a-4ae6-9e26-e7de41cf9669" />
+
 
 # Firmware Overview
 
