@@ -524,9 +524,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "C:/Users/neil7/OneDrive/Documents/KiCad/10.0/projects/SplitKeyboard/SplitKeyboard/KeyBoardExportFilesGbrDrl/",
       "specctra_dsn": "",
-      "step": "SplitKeyboard.step",
+      "step": "SplitKeyboard.stl",
       "vrml": ""
     },
     "page_layout_descr_file": ""
