@@ -17,6 +17,15 @@ This is my very first keyboard project I made for the Half-Life YSWS by HackClub
 - A physical power switch to conserve battery while travelling
 - A custom case to conceal the raw PCB
 
+## How It Works
+
+A custom **42-key wireless split ergonomic keyboard** inspired by the Corne (`crkbd`), powered by **Seeed Studio XIAO nRF52840** microcontrollers and **ZMK Firmware**.
+
+* **Hardware & Matrix:** Each half has 21 keys (3×6 column-staggered layout + 3 thumb keys) wired electrically as a **5×5 diode matrix** (`col2row`) to fit the XIAO's compact GPIO count, plus 21 daisy-chained `SK6812MINI` RGB LEDs.
+* **Power:** Driven by a rechargeable LiPo battery per half with a physical power switch and a high-impedance voltage divider (`806kΩ` / `2MΩ` on `D0`) for wireless battery-level reporting.
+* **Wireless Split Firmware:** Runs **ZMK** over Bluetooth Low Energy, the right half (peripheral) sends keypresses wirelessly to the left half (central), which remaps the 5×5 matrix through a custom device-tree overlay and outputs HID keystrokes to the computer.
+
+
 ## CAD MODEL:
 
 So the 2 keyboards fit inside their own case held together by 4 M2 2.2mm screws each
